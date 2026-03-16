@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Taste Hotel</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+header{
+    background:#7b1113;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#333;
+}
+
+nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    text-align:center;
+}
+
+nav ul li{
+    display:inline-block;
+}
+
+nav ul li a{
+    display:block;
+    padding:15px 20px;
+    color:white;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    background:#7b1113;
+}
+
+section{
+    padding:40px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+}
+
+h2{
+    color:#7b1113;
+}
+
+.menu{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+.menu-category{
+    margin-top:20px;
+}
+
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px dashed #ccc;
+}
+
+.facilities{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    text-align:center;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Royal Taste Hotel</h1>
+<p>Authentic Taste | Quality Service | Memorable Dining</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#facilities">Facilities</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="home">
+<div class="container">
+<h2>Welcome to Royal Taste Hotel</h2>
+<p>
+Royal Taste Hotel is one of the finest restaurants in the city, known for its delicious food,
+comfortable environment, and friendly service. We offer a wide range of vegetarian and
+non-vegetarian dishes prepared with fresh ingredients and authentic spices.
+</p>
+
+<p>
+Our goal is to provide customers with high-quality food and a memorable dining experience.
+Whether you come with family, friends, or colleagues, Royal Taste Hotel is the perfect place
+to enjoy great meals.
+</p>
+
+<h3>Opening Hours</h3>
+<p><b>
+Monday – Sunday : 10:00 AM – 11:00 PM
+</b></p>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2>About Our Hotel</h2>
+
+<p>
+Established in 2015, Royal Taste Hotel has built a reputation for serving delicious and
+authentic food. Our chefs have years of experience in preparing traditional and modern dishes.
+</p>
+
+<p>
+We maintain strict hygiene standards and use high-quality ingredients to ensure the best taste
+for our customers.
+</p>
+
+<h3>Our Special Dishes</h3>
+
+<ul>
+<li>Paneer Butter Masala</li>
+<li>Veg Biryani</li>
+<li>Chicken Tandoori</li>
+<li>Butter Naan</li>
+<li>Special Thali</li>
+</ul>
+
+</div>
+</section>
+
+<section id="menu">
+<div class="container menu">
+
+<h2>Menu Card</h2>
+
+<div class="menu-category">
+<h3>Starters</h3>
+
+<div class="menu-item">
+<span>Tomato Soup</span>
+<span>₹80</span>
+</div>
+
+<div class="menu-item">
+<span>Paneer Tikka</span>
+<span>₹180</span>
+</div>
+
+<div class="menu-item">
+<span>Chicken Lollipop</span>
+<span>₹220</span>
+</div>
+
+</div>
+
+<div class="menu-category">
+<h3>Main Course</h3>
+
+<div class="menu-item">
+<span>Butter Paneer Masala</span>
+<span>₹240</span>
+</div>
+
+<div class="menu-item">
+<span>Veg Biryani</span>
+<span>₹200</span>
+</div>
+
+<div class="menu-item">
+<span>Chicken Curry</span>
+<span>₹260</span>
+</div>
+
+</div>
+
+<div class="menu-category">
+<h3>Desserts</h3>
+
+<div class="menu-item">
+<span>Gulab Jamun</span>
+<span>₹90</span>
+</div>
+
+<div class="menu-item">
+<span>Ice Cream</span>
+<span>₹70</span>
+</div>
+
+</div>
+
+<div class="menu-category">
+<h3>Beverages</h3>
+
+<div class="menu-item">
+<span>Lassi</span>
+<span>₹60</span>
+</div>
+
+<div class="menu-item">
+<span>Cold Drink</span>
+<span>₹40</span>
+</div>
+
+<div class="menu-item">
+<span>Fresh Lime Juice</span>
+<span>₹50</span>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="facilities">
+<div class="container">
+
+<h2>Our Facilities</h2>
+
+<div class="facilities">
+
+<div class="box">
+<h3>🍽 Family Dining</h3>
+<p>Comfortable seating for families and groups.</p>
+</div>
+
+<div class="box">
+<h3>🚗 Parking</h3>
+<p>Spacious parking area for customers.</p>
+</div>
+
+<div class="box">
+<h3>📶 Free WiFi</h3>
+<p>High-speed internet available for guests.</p>
+</div>
+
+<div class="box">
+<h3>🥡 Takeaway</h3>
+<p>Quick takeaway service for busy customers.</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+
+<h2>Contact Us</h2>
+
+<p><b>Address:</b> Ghodbunder Road near Bombay Dhaba, Thane, India</p>
+<p><b>Phone:</b> +91 7885889880</p>
+<p><b>Email:</b> royaltastehotel@email.com</p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Royal Taste Hotel | All Rights Reserved</p>
+</footer>
+<p> Website Made by:
+<ol>
+<li> 25806 Arnav Sawant </li>
+<li> 25807 Samuel Augustine</li>
+<li> 25815 Tauqeer Faquih </li>
+</p>
+
+</body>
+</html>
